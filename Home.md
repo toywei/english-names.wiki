@@ -1,4 +1,3 @@
-namelist_id	grab_url	isboy	given_name
 12883	http://www.yingwenming.com/boy/boy-names-Z.htm	1	Zanebono
 12882	http://www.yingwenming.com/boy/boy-names-Z.htm	1	Zander
 12881	http://www.yingwenming.com/boy/boy-names-Z.htm	1	Zalman
